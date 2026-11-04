@@ -1,5 +1,7 @@
 # 指纹浏览器真实数据汇集：2026 指纹浏览器开源+闭源方案整理
 
+> 这是 2026 年 7 月整理的历史笔记。商用产品的选型与价格请查看[新版指纹浏览器目录](https://github.com/fingerprint-browser/fingerprint-browser-directory)。指纹库与隐私配置参考已补入[开源工具指南](https://github.com/fingerprint-browser/fingerprint-browser-directory/blob/main/guides/best-open-source-fingerprint-browsers.md)。本文包含比特浏览器推广链接。
+
 >
 > 内容根据 2026 年 7 月官网公开页面、价格页、客户端真实数据整理，不同产品的免费额度、套餐权益、折扣和计费方式变化都比较快，正式使用前建议再打开官网或客户端核实一次。（PS:多数商用产品还提供季度付、年付或活动折扣，本文优先整理月付与公开起步价，长期折扣后续可单独补充。）
 >
